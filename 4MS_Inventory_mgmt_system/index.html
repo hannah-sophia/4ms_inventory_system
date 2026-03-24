@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4MS Inventory - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h1>4MS Inventory System</h1>
+    <p class="subtitle">Sign in to manage your inventory</p>
+
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <div class="role-select">
+        <p>Login as:</p>
+        <label><input type="radio" name="role" value="Employee" required> Employee</label>
+        <label><input type="radio" name="role" value="Admin"> Admin</label>
+      </div>
+
+      <!-- ✅ No anchor tag, just a button -->
+      <button type="submit">Sign In</button>
+    </form>
+
+    <p class="register-link">Don't have an account? <a href="#" id="registerBtn">Register</a></p>
+    <p class="demo-note">Demo: Enter any username & password, then select a role.</p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
